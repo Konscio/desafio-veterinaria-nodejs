@@ -11,6 +11,7 @@ Aplicación desarrollada en Node.js para registrar y consultar citas veterinaria
 
 ## Estructura del proyecto
 
+```plaintext
 desafio-veterinaria-nodejs/
 │
 ├── img/
@@ -20,6 +21,7 @@ desafio-veterinaria-nodejs/
 ├── index.js
 ├── operaciones.js
 └── README.md
+```
 
 ## Funcionalidades
 
